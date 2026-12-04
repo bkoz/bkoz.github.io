@@ -17,10 +17,10 @@
   "author": "",
   "license": "MIT",
   "devDependencies": {
-    "electron": "^33.0.0"
+    "electron": "^45.6.1"
   },
   "allowScripts": {
-    "electron@33.4.11": true
+    "electron@45.6.1": true
   },
   "dependencies": {
     "hls.js": "^1.6.17"

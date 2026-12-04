@@ -665,12 +665,9 @@ function stopMetadataFetch() {
 }
 
 function openExternal(url) {
-    try {
-        const { shell } = require('electron');
-        shell.openExternal(url);
-    } catch (err) {
+    window.knkx.openExternal(url).catch(err => {
         console.error('Failed to open external link:', err);
-    }
+    });
 }
 
 // Playlist functions (now for history tracking)
